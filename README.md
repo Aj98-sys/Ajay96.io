@@ -11,7 +11,7 @@
 
 ## 👨‍💻 Professional Summary
 
-Detail-oriented and analytical Technical Writer with **3.6 years of experience** in creating high-quality technical documentation. Proven ability to deliver documentation on time without compromising quality. Strong background in technical writing, proofreading, and collaboration with cross-functional teams. Adept at working independently as well as in team environments.
+Detail-oriented and analytical Technical Writer with **3. years of experience** in creating high-quality technical documentation. Proven ability to deliver documentation on time without compromising quality. Strong background in technical writing, proofreading, and collaboration with cross-functional teams. Adept at working independently as well as in team environments.
 
 ---
 
